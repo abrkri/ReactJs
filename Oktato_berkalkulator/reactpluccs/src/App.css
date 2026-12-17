@@ -1,0 +1,63 @@
+.container {
+  width: 700px;
+  max-width: calc(100% - 32px);
+  margin: 50px auto;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ccc;
+}
+
+.container h1 {
+  margin: 0 0 15px;
+  font-size: 26px;
+  font-weight: normal;
+  color: #222;
+}
+
+.container p {
+  color: #444;
+  line-height: 1.5;
+}
+
+.upload-box {
+  margin-top: 25px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  background: #f7f7f7;
+}
+
+.upload-box input {
+  display: block;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.upload-box button {
+  padding: 8px 14px;
+  color: white;
+  background: #444;
+  border: 1px solid #333;
+  cursor: pointer;
+}
+
+.upload-box button:hover:not(:disabled) {
+  background: #222;
+}
+
+.upload-box button:disabled {
+  background: #999;
+  border-color: #999;
+  cursor: not-allowed;
+}
+
+.file-name {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.message {
+  margin-top: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background: #f7f7f7;
+}
